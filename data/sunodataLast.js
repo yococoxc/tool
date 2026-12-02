@@ -1,6 +1,23 @@
 var tracksLast = [
 
     {
+        title: "随笔55-说爱你",
+        array: [
+              {
+                "mp3": "https://cdn1.suno.ai/d85540d7-2ecf-49c4-b610-cadadcac3914.mp3",
+                "name2": "随笔55-说爱你_14"
+              },
+              {
+                "mp3": "https://cdn1.suno.ai/1b273315-6e34-4ae1-a0c0-c49aeecd5d8f.mp3",
+                "name2": "随笔55-说爱你_8f"
+              },
+              {
+                "mp3": "https://cdn1.suno.ai/426cc1fa-2bac-451c-bb69-0b90c3d724c0.mp3",
+                "name2": "随笔55-说爱你_c0"
+              },
+        ]
+    },
+    {
         title: "世界初见的奇迹，二人的物语（V6mini）",
         array: [
               {
